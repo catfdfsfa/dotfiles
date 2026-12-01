@@ -1,8 +1,24 @@
 {
   "plugins": {
+    "nvim-colorizer.lua": {
+      "rev": "72a05f62c52241bc7441c820eb53946f92b2e6a4",
+      "src": "https://github.com/catgoose/nvim-colorizer.lua"
+    },
+    "nvim-treesitter": {
+      "rev": "d3b72927d068ca6d30a7e2abf2eea660a14414a9",
+      "src": "https://github.com/nvim-treesitter/nvim-treesitter"
+    },
+    "tabout.nvim": {
+      "rev": "9a3499480a8e53dcaa665e2836f287e3b7764009",
+      "src": "https://github.com/abecodes/tabout.nvim"
+    },
     "tiny-cmdline.nvim": {
       "rev": "b6bb66ee46421b7965cbc961c9fae89310a87bd1",
       "src": "https://github.com/rachartier/tiny-cmdline.nvim"
+    },
+    "treesj": {
+      "rev": "9f349ba62c524f065d6f43254d731ddf8319b9bf",
+      "src": "https://github.com/Wansmer/treesj"
     }
   }
 }

@@ -12,7 +12,6 @@ if status is-interactive
 	abbr -a c 'clear'
 ## 	abbr -a vim 'nvim'
 
-    alias ls "eza -MF --group-directories-first --smart-group --icons"
 	alias l='ls -l'
 	alias la='ls -a'
 	alias lla='ls -la'

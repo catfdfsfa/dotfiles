@@ -1,6 +1,6 @@
+-- lua/config/plugins.lua
 require("plugins.cmdline")
-require("config.colorizer")
-require("config.ttabout")
-require("config.treesitter")
-require("config.treesj")
-
+require("plugins.colorizer")
+require("plugins.treesitter")
+require("plugins.tabout")
+require("plugins.treesj")
