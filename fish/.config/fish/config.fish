@@ -10,7 +10,7 @@ if status is-interactive
 	set -g fish_greeting
 	abbr -a ff 'fastfetch'
 	abbr -a c 'clear'
-## 	abbr -a vim 'nvim'
+ 	abbr -a vim 'nvim'
 
 	alias l='ls -l'
 	alias la='ls -a'
