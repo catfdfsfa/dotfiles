@@ -8,10 +8,11 @@ if status is-interactive
 	set -g fish_greeting
 	abbr -a ff 'fastfetch'
 	abbr -a c 'clear'
-	alias l='ls -l'
-	alias la='ls -a'
-	alias lla='ls -la'
-	alias lt='ls --tree'
+    alias ls "eza -F --group-directories-first --smart-group --icons"
+    alias l "ls -l"
+    alias la "ls -a"
+    alias lla "ls -la"
+    alias lt "ls --tree"
 	alias cat='bat'
 	alias df='df -h'
 	zoxide init fish | source
