@@ -33,11 +33,11 @@
     "text": "echo $(( ($(date +%s) - $(date -d 2026-08-19 +%s)) / 86400 )) days ago" },
     "break",
     { "type": "custom", "format": "───═══Hardware═══───" },
-    { "type": "host",     "key":  " \uf108  Host",    "format": "{2}" },
+    { "type": "host",     "key":  " \uf108  Host",    "format": "{1}" },
     { "type": "memory",   "key":  " \uefc5  RAM",    "format": "{2}" },
     { "type": "cpu",      "key":  " \uf4bc  CPU",    "format": "{1}" },
-    { "type": "gpu",      "key":  " \uf26c  GPU",    "format": "{2}" },
-    { "type": "custom", "format": "╚═══════════════════════════════╝" },
+    { "type": "gpu",      "key":  " \uf26c  GPU",    "format": "{2}", "hideType": "integrated" },
+    { "type": "custom", "format": "╠════════════════════════════════════──────" },
     "colors"
   ]
 }
