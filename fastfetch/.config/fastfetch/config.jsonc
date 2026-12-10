@@ -1,37 +1,43 @@
 {
-  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
   "logo": {
-    "type": "small",
-    "padding": {
-      "top": 2
-    }
+    "type": "file",
+    "source": "~/dotfiles/fastfetch/.config/fastfetch/logo.txt",
+    "color": {
+      "1": "#078D70",
+      "2": "#26CEAA",
+      "3": "#98E8C1",
+      "4": "#FFFFFF",
+      "5": "#7BADE2",
+      "6": "#5049CC",
+      "7": "#3D1A78"
+  },
+  "padding": { "top": 2, "right": 3 }
   },
   "display": {
-    "separator": "  ",
-    "color": {
-      "keys": "green"
-    }
+  "separator": "  ",
+  "color": { "keys": "#69BCF4" }
   },
   "modules": [
     "title",
-    "separator",
-    { "type": "host",     "key": "\uf108  Host" },
-    { "type": "os",       "key": "\uf303  OS" },
-    { "type": "wm",       "key": "\uf2d0  WM" },
-    { "type": "terminal", "key": "\uf120  Term" },
-    { "type": "shell",    "key": "\uf489  Shell" },
+    { "type": "custom", "format": "───═══Software═══───" },
+    { "type": "os",       "key":  " \uf303  OS",    "format": "{2}" },
+    { "type": "wm",       "key":  " \uf2d0  WM",    "format": "{2}" },
+    { "type": "shell",    "key":  " \uf120  Shell",    "format": "{3}" },
+    { "type": "terminal", "key":  " \uf489  Term",    "format": "{5}" },
     "break",
-    {
-        "type": "command",
-        "key": "OS Age",
-        "text": "echo $(( ($(date +%s) - $(stat -c %W /)) / 86400 )) days"
-    },
-    "uptime",
+    { "type": "custom", "format": "───═══Time═══───" },
+    { "type": "command", "key":   " \uf073  OS Age",
+    "text": "echo $(( ($(date +%s) - $(stat -c %W /)) / 86400 )) days" },
+    { "type": "uptime", "key":    " \uf017  Uptime" },
+    { "type": "command", "key":   " \uf004  Hopped on Linux",
+    "text": "echo $(( ($(date +%s) - $(date -d 2026-08-19 +%s)) / 86400 )) days ago" },
     "break",
-    { "type": "memory",   "key": "\uefc5  RAM" },
-    { "type": "cpu",      "key": "\uf4bc  CPU" },
-    { "type": "gpu",      "key": "\uf26c  GPU" },
-    "separator",
+    { "type": "custom", "format": "───═══Hardware═══───" },
+    { "type": "host",     "key":  " \uf108  Host",    "format": "{2}" },
+    { "type": "memory",   "key":  " \uefc5  RAM",    "format": "{2}" },
+    { "type": "cpu",      "key":  " \uf4bc  CPU",    "format": "{1}" },
+    { "type": "gpu",      "key":  " \uf26c  GPU",    "format": "{2}" },
+    { "type": "custom", "format": "╚═══════════════════════════════╝" },
     "colors"
   ]
 }
