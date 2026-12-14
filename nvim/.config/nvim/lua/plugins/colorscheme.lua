@@ -3,9 +3,8 @@ vim.pack.add({
     "https://github.com/morhetz/gruvbox",
 })
 
--- настройки задаются ДО применения темы
-vim.g.gruvbox_contrast_dark = "hard"   -- soft | medium | hard (по желанию)
+vim.g.gruvbox_contrast_dark = "hard"   
 
 vim.o.termguicolors = true
-vim.o.background = "dark"              -- или "light"
+vim.o.background = "dark"             
 vim.cmd.colorscheme("gruvbox")
